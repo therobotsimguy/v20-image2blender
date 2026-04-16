@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+*.blend1
+*.usd
+*.usda
+*.usdc
+renders/
+output/

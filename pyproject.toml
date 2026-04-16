@@ -1,0 +1,11 @@
+[project]
+name = "v20-image2blender"
+version = "0.1.0"
+description = "Purely agentic image-to-USD pipeline via Blender, powered by Claude SDK"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.92.0",
+]
+
+[project.scripts]
+v20 = "v20_image2blender.pipeline:main"
